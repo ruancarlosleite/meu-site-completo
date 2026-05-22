@@ -1,0 +1,395 @@
+/* VARIÁVEIS */
+:root {
+  --primaria: rgb(38, 36, 112);
+  --secundaria: #0f172a;
+  --destaque: #270070;
+  --fundo: #eeeeee;
+  --texto: #1e40af;
+  --texto-2: #000000;
+  --borda: #000000;
+  --raio: 12px;
+  --sombra: 0 8px 30px rgba(15, 23, 42, .06);
+}
+
+/* RESET */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--fundo);
+  color: var(--primaria);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* HEADER */
+header {
+  background: var(--primaria);
+  color: rgb(255, 255, 255);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+}
+
+.menu nav {
+  display: flex;
+  gap: 20px;
+}
+
+
+.menu h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  gap: 4px;
+}
+
+nav a {
+  color: rgba(255, 255, 255, 0.92);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: .95rem;
+  transition: background .18s ease, transform .12s ease;
+}
+
+nav a:hover,
+nav a.ativo {
+  background: rgba(255, 255, 255, .18);
+  color: rgb(255, 255, 255);
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(38, 36, 112, 0.267), rgba(0, 0, 0, 0.514)),
+      url(/img/Avião.jpg) center/cover;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.hero-texto {
+  flex: 1 1 680px;
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+section {
+  padding: 60px 20px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+section h1,
+section h2,
+section h3 {
+  margin-bottom: 16px;
+}
+
+.secao p {
+  line-height: 1.8;
+  color: var(--texto-2);
+  font-size: 1rem;
+  text-align: center;
+}
+
+ul {
+  list-style: disc inside;
+  margin-top: 16px;
+  color: var(--texto-2);
+  line-height: 1.8;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: var(--primaria);
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: white;
+  color: var(--primaria);
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primaria);
+  box-shadow: 0 8px 30px rgba(37, 99, 235, .08);
+}
+
+.card-body {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+}
+
+.card-body p {
+  margin: 0;
+  color: var(--texto-2);
+  line-height: 1.7;
+}
+
+.card-body a {
+  margin-top: auto;
+}
+
+.hero-texto {
+  flex: 2;
+}
+
+.hero-texto h2 {
+  font-size: 2.6rem;
+  margin-bottom: 14px;
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+  color: white;
+}
+
+.hero-texto p {
+  color: rgb(255, 255, 255);
+  opacity: .85;
+  margin-bottom: 24px;
+}
+
+
+/* GRADE DE CARDS */
+.grade {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: stretch;
+  flex-direction: row;
+}
+
+.card {
+  flex: 1 1 200px;
+  max-width: 280px;
+  background: white;
+  border-radius: var(--raio);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-direction: column;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 20px 40px rgba(2, 6, 23, .12);
+}
+
+
+.card-img {
+  height: 160px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-body {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(180deg, #09122a 0%, #061226 100%);
+  color: rgba(255, 255, 255, .78);
+  padding: 48px 20px 32px;
+
+}
+
+.footer-grid {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 180px;
+}
+
+.footer-col h3 {
+  color: white;
+  margin-bottom: 14px;
+}
+
+.footer-col a {
+  color: rgba(255, 255, 255, .6);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, .1);
+  padding-top: 20px;
+  text-align: center;
+  font-size: .85rem;
+}
+
+/* COMPONENTES */
+
+.btn-primario {
+  display: block;
+  width: max-content;
+  background: var(--destaque);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .2s, transform .1s;
+}
+
+.btn-primario:hover {
+  background: #0891b2;
+  transform: translateY(-2px);
+}
+
+.secao {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.secao-larga {
+  max-width: 1100px;
+}
+
+.grade {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+form {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+  background: white;
+  padding: 30px;
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  border: 1px solid var(--borda);
+}
+
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: -10px;
+  color: var(--texto);
+}
+
+.secao-titulo {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+
+.secao-titulo h2 {
+  font-size: 1.8rem;
+  color: var(--primaria);
+}
+
+.secao-titulo p {
+  font-size: 1.8rem;
+  color: var(--primaria);
+}
+
+.menu nav a.ativo {
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  border-bottom: 2px solid var(--secundaria);
+}
+
+.secao .btn-primario {
+  display: inline-flex;
+  margin: 24px auto 0;
+}
